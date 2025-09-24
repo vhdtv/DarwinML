@@ -19,7 +19,7 @@ Demonstrar como algoritmos genéticos podem ser usados para otimizar hiperparâm
 
 ## 📁 Estrutura do Projeto
 
-
+```bash
 DarwinML/
 ├── data/                 # Datasets utilizados
 ├── src/                  # Código-fonte dos modelos e otimizações
@@ -27,7 +27,7 @@ DarwinML/
 ├── main.py               # Script principal de execução
 ├── requirements.txt      # Dependências do projeto
 └── README.md             # Documentação do projeto
-
+```
 ## 📊 Datasets Utilizados
 
 - **Iris Dataset**: Classificação de espécies de flores com base em medidas.
@@ -70,3 +70,4 @@ Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou enviar
 ## 📄 Licença
 
 Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
+
